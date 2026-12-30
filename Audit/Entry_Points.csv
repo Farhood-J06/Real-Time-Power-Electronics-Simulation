@@ -1,0 +1,92 @@
+ID,File,Purpose,Offline_or_analysis_command
+01,Experiments/Test_01_Sine_100us/Test01_Sine_Auto.m,Portable runner. Specify mode.,Test01_Sine_Auto('offline');
+01,Experiments/Test_01_Sine_100us/Study/DPC_Sine_100us_a3b52126.slx,Offline comparison model,s = sim('DPC_Sine_100us_a3b52126');
+01,Experiments/Test_01_Sine_100us/templates/T01_Base.slx,"Runner template, do not run directly",
+01,Experiments/Test_01_Sine_100us/templates/T01_Base_RT.slx,"Runner template, do not run directly",
+01,Experiments/Test_01_Sine_100us/templates/T01_Base_RT_Jitter.slx,"Runner template, do not run directly",
+02,Experiments/Test_02_Sine_50us/ClockCheck/DPC50_Probe.m,Historical or live-capable. Inspect before use.,
+02,Experiments/Test_02_Sine_50us/Data/Test02_Check50us.m,Archived sine audit,"Test02_Check50us('data',fullfile(pwd,'Test02_Jitter_RawData_01.mat'));"
+02,Experiments/Test_02_Sine_50us/Data/Test02_TimerSweep.m,Historical or live-capable. Inspect before use.,
+02,Experiments/Test_02_Sine_50us/Manual/DPC_Manual.m,Manual kit. Open does not start the live run.,DPC_Manual('offline');
+02,Experiments/Test_02_Sine_50us/ClockCheck/Probe.slx,"Saved model, inspect in context",
+02,Experiments/Test_02_Sine_50us/ClockCheck/Probe_RT_Jitter.slx,"Saved model, inspect in context",
+02,Experiments/Test_02_Sine_50us/Data/Test02_Sine_50us.slx,"Saved model, inspect in context",
+02,Experiments/Test_02_Sine_50us/Data/Test02_Sine_50us_RT.slx,"Saved model, inspect in context",
+02,Experiments/Test_02_Sine_50us/Data/Test02_Sine_50us_RT_Jitter.slx,"Saved model, inspect in context",
+02,Experiments/Test_02_Sine_50us/Manual/DPC2_Sine_50us_Base_OFF.slx,Manual offline model,
+02,Experiments/Test_02_Sine_50us/Manual/DPC2_Sine_50us_Base_RT.slx,Manual kernel model,
+02,Experiments/Test_02_Sine_50us/Manual/DPC2_Sine_50us_Timestamp_OFF.slx,Manual offline model,
+02,Experiments/Test_02_Sine_50us/Manual/DPC2_Sine_50us_Timestamp_RT.slx,Manual kernel model,
+02,Experiments/Test_02_Sine_50us/Study/DPC_Sine_50us_a3b52126.slx,Offline comparison model,s = sim('DPC_Sine_50us_a3b52126');
+03,Experiments/Test_03_RC_100us/Manual/DPC_Manual.m,Manual kit. Open does not start the live run.,DPC_Manual('offline');
+03,Experiments/Test_03_RC_100us/Test03_RC_Auto.m,Portable runner. Specify mode.,Test03_RC_Auto('offline');
+03,Experiments/Test_03_RC_100us/Manual/DPC2_RC_100us_OFF.slx,Manual offline model,
+03,Experiments/Test_03_RC_100us/Manual/DPC2_RC_100us_RT.slx,Manual kernel model,
+03,Experiments/Test_03_RC_100us/Study/DPC_RC_100us_a3b52126.slx,Offline comparison model,s = sim('DPC_RC_100us_a3b52126');
+03,Experiments/Test_03_RC_100us/templates/T03_Base.slx,"Runner template, do not run directly",
+03,Experiments/Test_03_RC_100us/templates/T03_Base_RT.slx,"Runner template, do not run directly",
+03,Experiments/Test_03_RC_100us/templates/T03_Base_RT_Jitter.slx,"Runner template, do not run directly",
+03B,Experiments/Test_03_RC_50us/Manual/DPC_Manual.m,Manual kit. Open does not start the live run.,DPC_Manual('offline');
+03B,Experiments/Test_03_RC_50us/Manual/DPC2_RC_50us_OFF.slx,Manual offline model,
+03B,Experiments/Test_03_RC_50us/Manual/DPC2_RC_50us_RT.slx,Manual kernel model,
+03B,Experiments/Test_03_RC_50us/Study/DPC_RC_50us_a3b52126.slx,Offline comparison model,s = sim('DPC_RC_50us_a3b52126');
+04,Experiments/Test_04_RL_100us/Manual/DPC_Manual.m,Manual kit. Open does not start the live run.,DPC_Manual('offline');
+04,Experiments/Test_04_RL_100us/Test04_RL_Auto.m,Portable runner. Specify mode.,Test04_RL_Auto('offline');
+04,Experiments/Test_04_RL_100us/Manual/DPC2_RL_100us_OFF.slx,Manual offline model,
+04,Experiments/Test_04_RL_100us/Manual/DPC2_RL_100us_RT.slx,Manual kernel model,
+04,Experiments/Test_04_RL_100us/Study/DPC_RL_100us_a3b52126.slx,Offline comparison model,s = sim('DPC_RL_100us_a3b52126');
+04,Experiments/Test_04_RL_100us/templates/T04_Base.slx,"Runner template, do not run directly",
+04,Experiments/Test_04_RL_100us/templates/T04_Base_RT.slx,"Runner template, do not run directly",
+04,Experiments/Test_04_RL_100us/templates/T04_Base_RT_Jitter.slx,"Runner template, do not run directly",
+04B,Experiments/Test_04_RL_50us/Manual/DPC_Manual.m,Manual kit. Open does not start the live run.,DPC_Manual('offline');
+04B,Experiments/Test_04_RL_50us/Manual/DPC2_RL_50us_OFF.slx,Manual offline model,
+04B,Experiments/Test_04_RL_50us/Manual/DPC2_RL_50us_RT.slx,Manual kernel model,
+04B,Experiments/Test_04_RL_50us/Study/DPC_RL_50us_a3b52126.slx,Offline comparison model,s = sim('DPC_RL_50us_a3b52126');
+05,Experiments/Test_05_RLC_100us/Manual/DPC_Manual.m,Manual kit. Open does not start the live run.,DPC_Manual('offline');
+05,Experiments/Test_05_RLC_100us/Test05_RLC_Auto.m,Portable runner. Specify mode.,Test05_RLC_Auto('offline');
+05,Experiments/Test_05_RLC_100us/Manual/DPC2_RLC_100us_OFF.slx,Manual offline model,
+05,Experiments/Test_05_RLC_100us/Manual/DPC2_RLC_100us_RT.slx,Manual kernel model,
+05,Experiments/Test_05_RLC_100us/Study/DPC_RLC_100us_a3b52126.slx,Offline comparison model,s = sim('DPC_RLC_100us_a3b52126');
+05,Experiments/Test_05_RLC_100us/templates/T05_Base.slx,"Runner template, do not run directly",
+05,Experiments/Test_05_RLC_100us/templates/T05_Base_RT.slx,"Runner template, do not run directly",
+05,Experiments/Test_05_RLC_100us/templates/T05_Base_RT_Jitter.slx,"Runner template, do not run directly",
+05B,Experiments/Test_05_RLC_50us/Manual/DPC_Manual.m,Manual kit. Open does not start the live run.,DPC_Manual('offline');
+05B,Experiments/Test_05_RLC_50us/Manual/DPC2_RLC_50us_OFF.slx,Manual offline model,
+05B,Experiments/Test_05_RLC_50us/Manual/DPC2_RLC_50us_RT.slx,Manual kernel model,
+05B,Experiments/Test_05_RLC_50us/Study/DPC_RLC_50us_a3b52126.slx,Offline comparison model,s = sim('DPC_RLC_50us_a3b52126');
+06,Experiments/Test_06_Buck_100us/Test06_Buck_Auto.m,Portable runner. Specify mode.,Test06_Buck_Auto('offline');
+06,Experiments/Test_06_Buck_100us/templates/T06_Base.slx,"Runner template, do not run directly",
+06,Experiments/Test_06_Buck_100us/templates/T06_Base_RT.slx,"Runner template, do not run directly",
+06,Experiments/Test_06_Buck_100us/templates/T06_Base_RT_Jitter.slx,"Runner template, do not run directly",
+07,Experiments/Test_07_Boost_100us/Test07_Boost_Auto.m,Portable runner. Specify mode.,Test07_Boost_Auto('offline');
+07,Experiments/Test_07_Boost_100us/templates/T07_Base.slx,"Runner template, do not run directly",
+07,Experiments/Test_07_Boost_100us/templates/T07_Base_RT.slx,"Runner template, do not run directly",
+07,Experiments/Test_07_Boost_100us/templates/T07_Base_RT_Jitter.slx,"Runner template, do not run directly",
+08,Experiments/Test_08_BuckBoost_100us/Test08_BuckBoost_Auto.m,Portable runner. Specify mode.,Test08_BuckBoost_Auto('offline');
+08,Experiments/Test_08_BuckBoost_100us/templates/T08_Base.slx,"Runner template, do not run directly",
+08,Experiments/Test_08_BuckBoost_100us/templates/T08_Base_RT.slx,"Runner template, do not run directly",
+08,Experiments/Test_08_BuckBoost_100us/templates/T08_Base_RT_Jitter.slx,"Runner template, do not run directly",
+09,Experiments/Test_09_Inverter_100us/Test09_Inverter_Auto.m,Portable runner. Specify mode.,Test09_Inverter_Auto('offline');
+09,Experiments/Test_09_Inverter_100us/templates/T09_Base.slx,"Runner template, do not run directly",
+09,Experiments/Test_09_Inverter_100us/templates/T09_Base_RT.slx,"Runner template, do not run directly",
+09,Experiments/Test_09_Inverter_100us/templates/T09_Base_RT_Jitter.slx,"Runner template, do not run directly",
+10,Experiments/Test_10_ThreePhase_100us/Test10_ThreePhase_Auto.m,Portable runner. Specify mode.,Test10_ThreePhase_Auto('offline');
+10,Experiments/Test_10_ThreePhase_100us/templates/T10_Base.slx,"Runner template, do not run directly",
+10,Experiments/Test_10_ThreePhase_100us/templates/T10_Base_RT.slx,"Runner template, do not run directly",
+10,Experiments/Test_10_ThreePhase_100us/templates/T10_Base_RT_Jitter.slx,"Runner template, do not run directly",
+11,Experiments/Test_11_PQ_100us/Test11_PQ_Auto.m,Portable runner. Specify mode.,Test11_PQ_Auto('offline');
+11,Experiments/Test_11_PQ_100us/templates/T11_Base.slx,"Runner template, do not run directly",
+11,Experiments/Test_11_PQ_100us/templates/T11_Base_RT.slx,"Runner template, do not run directly",
+11,Experiments/Test_11_PQ_100us/templates/T11_Base_RT_Jitter.slx,"Runner template, do not run directly",
+12,Experiments/Test_12_DPC_100us/Test12_DPC_Auto.m,Portable runner. Specify mode.,Test12_DPC_Auto('offline');
+12,Experiments/Test_12_DPC_100us/templates/T12_Base.slx,"Runner template, do not run directly",
+12,Experiments/Test_12_DPC_100us/templates/T12_Base_RT.slx,"Runner template, do not run directly",
+12,Experiments/Test_12_DPC_100us/templates/T12_Base_RT_Jitter.slx,"Runner template, do not run directly",
+13,Experiments/Test_13_DPC_Delay_100us/Test13_DPC_Delay_Auto.m,Portable runner. Specify mode.,Test13_DPC_Delay_Auto('offline');
+13,Experiments/Test_13_DPC_Delay_100us/templates/T13_Base.slx,"Runner template, do not run directly",
+13,Experiments/Test_13_DPC_Delay_100us/templates/T13_Base_RT.slx,"Runner template, do not run directly",
+13,Experiments/Test_13_DPC_Delay_100us/templates/T13_Base_RT_Jitter.slx,"Runner template, do not run directly",
+12L,Experiments/timing/run_stability.m,Long observation. Use selftest only for analysis.,run_stability('selftest');
+12L,Experiments/timing/START_HERE.m,Historical or live-capable. Inspect before use.,
+12L,Experiments/timing/templates/T12_Base_RT_Jitter.slx,"Runner template, do not run directly",
+Suite,Experiments/run_all.m,Sequential runner,"reports = run_all('offline',[1]);"

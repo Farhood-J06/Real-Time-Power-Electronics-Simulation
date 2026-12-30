@@ -1,0 +1,17 @@
+cff-version: 1.2.0
+type: software
+message: "Please cite this software and include the experiment identifier and Git commit in your methods."
+title: "Desktop Real-Time Simulation of Power Converters and Predictive Direct Power Control"
+authors:
+  - family-names: "Jahanian"
+    given-names: "Farhood"
+  - family-names: "Seifaei"
+    given-names: "Alborz"
+abstract: "MATLAB and Simulink experiments with archived numerical, execution and timestamp measurements for a desktop power electronics benchmark."
+keywords:
+  - power electronics
+  - direct power control
+  - MATLAB
+  - Simulink
+  - real-time simulation
+  - scheduling jitter

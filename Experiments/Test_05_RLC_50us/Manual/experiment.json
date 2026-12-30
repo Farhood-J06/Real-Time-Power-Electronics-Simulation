@@ -1,0 +1,1 @@
+{"id":"RLC_50us","kind":"RLC","step_us":50,"models":[{"variant":"timestamp","timestamp":true,"rt":"DPC2_RLC_50us_RT","offline":"DPC2_RLC_50us_OFF"}]}

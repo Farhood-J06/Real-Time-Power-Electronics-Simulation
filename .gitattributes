@@ -1,0 +1,10 @@
+* text=auto eol=lf
+*.slx binary
+*.mat binary
+*.pdf binary
+*.docx binary
+*.png binary
+*.csv -text whitespace=cr-at-eol
+*.svg text eol=lf
+*.m text eol=lf
+*.py text eol=lf

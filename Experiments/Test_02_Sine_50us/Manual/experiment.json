@@ -1,0 +1,1 @@
+{"id":"Sine_50us","kind":"Sine","step_us":50,"models":[{"variant":"timestamp","timestamp":true,"rt":"DPC2_Sine_50us_Timestamp_RT","offline":"DPC2_Sine_50us_Timestamp_OFF"},{"variant":"base","timestamp":false,"rt":"DPC2_Sine_50us_Base_RT","offline":"DPC2_Sine_50us_Base_OFF"}]}

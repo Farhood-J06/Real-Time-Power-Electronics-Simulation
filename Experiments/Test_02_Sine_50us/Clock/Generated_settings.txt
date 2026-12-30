@@ -1,0 +1,6 @@
+Test02_Sine_50us_RT_Jitter.c  |  Selected lines from the original build
+
+188   Test02_Sine_50us_RT_Jitter_M->Timing.sampleTimes[0] = (5.0E-5);
+204   Test02_Sine_50us_RT_Jitter_M->Timing.stepSize0 = 5.0E-5;
+229   Test02_Sine_50us_RT_Jitter_M->Timing.stepSize = (5.0E-5);
+230   rtsiSetFixedStepSize(&Test02_Sine_50us_RT_Jitter_M->solverInfo, 5.0E-5);

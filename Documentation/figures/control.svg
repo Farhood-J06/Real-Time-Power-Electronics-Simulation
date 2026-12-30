@@ -1,0 +1,41 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1120" height="468" viewBox="0 0 1120 468" role="img">
+<title>One-step delay compensation</title><desc>Simulated reactive power around the command change at 60 ms  /  Test 13</desc>
+<rect width="100%" height="100%" rx="16" fill="#F6FAFB"/>
+<g font-family="Arial, Helvetica, sans-serif">
+<text x="42" y="48" text-anchor="start" font-size="27" font-weight="700" fill="#123347">One-step delay compensation</text>
+<text x="42" y="80" text-anchor="start" font-size="18" font-weight="400" fill="#4A6476">Simulated reactive power around the command change at 60 ms  /  Test 13</text>
+<line x1="45" y1="118" x2="77" y2="118" stroke="#BD4A23" stroke-width="3" stroke-dasharray="none"/>
+<text x="86" y="124" text-anchor="start" font-size="17" font-weight="700" fill="#BD4A23">Delayed</text>
+<line x1="217" y1="118" x2="249" y2="118" stroke="#00776D" stroke-width="3" stroke-dasharray="none"/>
+<text x="258" y="124" text-anchor="start" font-size="17" font-weight="700" fill="#00776D">Compensated</text>
+<line x1="449" y1="118" x2="481" y2="118" stroke="#123347" stroke-width="3" stroke-dasharray="6 4"/>
+<text x="490" y="124" text-anchor="start" font-size="17" font-weight="700" fill="#123347">Reference</text>
+<line x1="95" y1="399.4" x2="795" y2="399.4" stroke="#CDDFE4" stroke-width="1" stroke-dasharray="none"/>
+<text x="80" y="405.4" text-anchor="end" font-size="16" font-weight="400" fill="#4A6476">-0.2</text>
+<line x1="95" y1="347" x2="795" y2="347" stroke="#CDDFE4" stroke-width="1" stroke-dasharray="none"/>
+<text x="80" y="353" text-anchor="end" font-size="16" font-weight="400" fill="#4A6476">0.0</text>
+<line x1="95" y1="294.6" x2="795" y2="294.6" stroke="#CDDFE4" stroke-width="1" stroke-dasharray="none"/>
+<text x="80" y="300.6" text-anchor="end" font-size="16" font-weight="400" fill="#4A6476">0.2</text>
+<line x1="95" y1="242.2" x2="795" y2="242.2" stroke="#CDDFE4" stroke-width="1" stroke-dasharray="none"/>
+<text x="80" y="248.2" text-anchor="end" font-size="16" font-weight="400" fill="#4A6476">0.4</text>
+<line x1="95" y1="189.8" x2="795" y2="189.8" stroke="#CDDFE4" stroke-width="1" stroke-dasharray="none"/>
+<text x="80" y="195.8" text-anchor="end" font-size="16" font-weight="400" fill="#4A6476">0.6</text>
+<text x="95" y="426" text-anchor="middle" font-size="16" font-weight="400" fill="#4A6476">58</text>
+<text x="235" y="426" text-anchor="middle" font-size="16" font-weight="400" fill="#4A6476">60</text>
+<text x="375" y="426" text-anchor="middle" font-size="16" font-weight="400" fill="#4A6476">62</text>
+<text x="515" y="426" text-anchor="middle" font-size="16" font-weight="400" fill="#4A6476">64</text>
+<text x="655" y="426" text-anchor="middle" font-size="16" font-weight="400" fill="#4A6476">66</text>
+<text x="795" y="426" text-anchor="middle" font-size="16" font-weight="400" fill="#4A6476">68</text>
+<text x="445" y="452" text-anchor="middle" font-size="17" font-weight="400" fill="#123347">Model time (ms)</text>
+<text x="40" y="161" text-anchor="start" font-size="17" font-weight="400" fill="#123347">var</text>
+<polyline points="95.00,336.34 102.00,301.37 109.00,330.97 116.00,357.19 123.00,380.12 130.00,370.32 137.00,362.43 144.00,317.51 151.00,337.28 158.00,353.72 165.00,366.96 172.00,377.11 179.00,384.31 186.00,326.61 193.00,270.49 200.00,327.31 207.00,381.37 214.00,379.59 221.00,375.25 228.00,368.50 235.00,359.50 242.00,350.43 249.00,285.00 256.00,222.44 263.00,214.58 270.00,265.35 277.00,312.56 284.00,294.18 291.00,274.19 298.00,252.75 305.00,230.01 312.00,270.13 319.00,306.75 326.00,275.30 333.00,243.21 340.00,240.16 347.00,272.51 354.00,301.32 361.00,261.67 368.00,222.08 375.00,247.34 382.00,269.24 389.00,287.87 396.00,282.60 403.00,279.11 410.00,294.06 417.00,305.80 424.00,314.45 431.00,259.19 438.00,205.55 445.00,213.03 452.00,271.46 459.00,326.76 466.00,322.90 473.00,316.58 480.00,307.97 487.00,297.22 494.00,284.47 501.00,269.88 508.00,265.10 515.00,262.10 522.00,245.21 529.00,226.70 536.00,270.19 543.00,310.08 550.00,282.14 557.00,253.28 564.00,223.63 571.00,258.24 578.00,289.35 585.00,317.03 592.00,276.34 599.00,235.76 606.00,233.07 613.00,296.61 620.00,317.04 627.00,270.20 634.00,224.03 641.00,241.65 648.00,256.01 655.00,267.25 662.00,275.50 669.00,280.90 676.00,283.58 683.00,278.23 690.00,274.67 697.00,274.12 704.00,270.99 711.00,265.45 718.00,257.65 725.00,247.74 732.00,235.86 739.00,283.13 746.00,327.07 753.00,320.28 760.00,252.43 767.00,232.86 774.00,211.85 781.00,253.69 788.00,291.87 795.00,326.45" fill="none" stroke="#BD4A23" stroke-linejoin="round" stroke-width="2.6"/>
+<polyline points="95.00,323.19 102.00,352.99 109.00,344.62 116.00,371.22 123.00,329.42 130.00,352.61 137.00,372.53 144.00,324.64 151.00,341.71 158.00,333.65 165.00,347.56 172.00,358.39 179.00,350.09 186.00,357.81 193.00,362.63 200.00,364.66 207.00,355.91 214.00,355.14 221.00,351.80 228.00,346.04 235.00,338.00 242.00,329.78 249.00,265.17 256.00,256.46 263.00,245.67 270.00,293.68 277.00,276.87 284.00,258.44 291.00,254.72 298.00,234.56 305.00,276.66 312.00,251.19 319.00,289.04 326.00,258.76 333.00,292.63 340.00,258.07 347.00,254.51 354.00,284.58 361.00,246.15 368.00,272.57 375.00,295.58 382.00,250.82 389.00,270.74 396.00,266.70 403.00,283.16 410.00,296.43 417.00,244.36 424.00,255.25 431.00,263.18 438.00,268.29 445.00,263.92 452.00,266.06 459.00,265.57 466.00,262.61 473.00,258.68 480.00,253.06 487.00,245.20 494.00,294.95 501.00,280.88 508.00,265.02 515.00,261.03 522.00,243.25 529.00,286.94 536.00,263.62 543.00,239.09 550.00,277.76 557.00,248.39 564.00,283.06 571.00,278.29 578.00,244.52 585.00,275.39 592.00,237.74 599.00,264.95 606.00,288.75 613.00,244.68 620.00,265.36 627.00,261.42 634.00,278.66 641.00,292.68 648.00,241.14 655.00,252.74 662.00,261.36 669.00,257.64 676.00,263.10 683.00,265.79 690.00,265.83 697.00,263.38 704.00,259.26 711.00,254.16 718.00,246.79 725.00,296.74 732.00,283.14 739.00,267.73 746.00,263.50 753.00,246.15 760.00,290.08 767.00,267.16 774.00,243.01 781.00,281.91 788.00,252.88 795.00,287.80" fill="none" stroke="#00776D" stroke-linejoin="round" stroke-width="2.6"/>
+<path d="M95 347 H235 V268.4 H795" stroke="#123347" stroke-width="2.2" stroke-dasharray="7 5" fill="none"/>
+<line x1="823" y1="131" x2="823" y2="415" stroke="#CDDFE4" stroke-width="1" stroke-dasharray="none"/>
+<text x="850" y="163" text-anchor="start" font-size="19" font-weight="700" fill="#123347">RMSE reduction</text>
+<text x="850" y="191" text-anchor="start" font-size="16" font-weight="400" fill="#4A6476">Full 100 ms record</text>
+<text x="850" y="253" text-anchor="start" font-size="39" font-weight="700" fill="#00776D">31.46%</text>
+<text x="850" y="282" text-anchor="start" font-size="17" font-weight="400" fill="#4A6476">Active power</text>
+<text x="850" y="351" text-anchor="start" font-size="39" font-weight="700" fill="#00776D">50.47%</text>
+<text x="850" y="380" text-anchor="start" font-size="17" font-weight="400" fill="#4A6476">Reactive power</text>
+</g></svg>

@@ -1,0 +1,507 @@
+﻿ID,Source,Metric,Printed,Recomputed,AbsDifference,Disposition
+01,test-01-sine-100us.pdf,offline rms,0.7071068,0.7071067811865626,1.881343747456299e-08,Within printed precision
+01,test-01-sine-100us.pdf,offline amplitude,1.0000000,1.0000000000000213,2.1316282072803006e-14,Within printed precision
+01,test-01-sine-100us.pdf,offline mean,-1.275e-15,-1.2931877790833823e-15,1.8187779083382293e-17,Floating-point scale
+01,test-01-sine-100us.pdf,offline RMSE,1.750e-14,1.750493960824622e-14,4.9396082462191365e-18,Within printed precision
+01,test-01-sine-100us.pdf,offline MaxError,3.941e-14,3.941291737419306e-14,2.9173741930577475e-18,Within printed precision
+01,test-01-sine-100us.pdf,rt rms,0.7071068,0.7071067811865626,1.881343747456299e-08,Within printed precision
+01,test-01-sine-100us.pdf,rt amplitude,1.0000000,1.0000000000000213,2.1316282072803006e-14,Within printed precision
+01,test-01-sine-100us.pdf,rt mean,-1.275e-15,-1.2931877790833823e-15,1.8187779083382293e-17,Floating-point scale
+01,test-01-sine-100us.pdf,rt RMSE,1.750e-14,1.750493960824622e-14,4.9396082462191365e-18,Within printed precision
+01,test-01-sine-100us.pdf,rt MaxError,3.941e-14,3.941291737419306e-14,2.9173741930577475e-18,Within printed precision
+01,test-01-sine-100us.pdf,jitter rms,0.7071068,0.7071067811865626,1.881343747456299e-08,Within printed precision
+01,test-01-sine-100us.pdf,jitter amplitude,1.0000000,1.0000000000000213,2.1316282072803006e-14,Within printed precision
+01,test-01-sine-100us.pdf,jitter mean,-1.275e-15,-1.2931877790833823e-15,1.8187779083382293e-17,Floating-point scale
+01,test-01-sine-100us.pdf,jitter RMSE,1.750e-14,1.750493960824622e-14,4.9396082462191365e-18,Within printed precision
+01,test-01-sine-100us.pdf,jitter MaxError,3.941e-14,3.941291737419306e-14,2.9173741930577475e-18,Within printed precision
+01,test-01-sine-100us.pdf,rt ExecMean,0.486944,0.48694373380329176,2.6619670823180286e-07,Within printed precision
+01,test-01-sine-100us.pdf,rt ExecP99,1.195961,1.1959612725780546,2.725780545720369e-07,Within printed precision
+01,test-01-sine-100us.pdf,rt ExecMax,3.170455,3.1704547542085337,2.4579146629122306e-07,Within printed precision
+01,test-01-sine-100us.pdf,jitter ExecMean,0.518146,0.5181459776108943,2.238910568053143e-08,Within printed precision
+01,test-01-sine-100us.pdf,jitter ExecP99,1.321730,1.3217301031781985,1.0317819842953213e-07,Within printed precision
+01,test-01-sine-100us.pdf,jitter ExecMax,3.349463,3.3494631511363453,1.5113634521668473e-07,Within printed precision
+01,test-01-sine-100us.pdf,Min,96.524877,96.52487692789896,7.21010451343318e-08,Within printed precision
+01,test-01-sine-100us.pdf,Mean,99.996388,99.996388312695,3.126950076648427e-07,Within printed precision
+01,test-01-sine-100us.pdf,Max,104.013138,104.01313767007674,3.2992325316172355e-07,Within printed precision
+01,test-01-sine-100us.pdf,RMS,0.604703,0.6047027307704059,2.692295940631695e-07,Within printed precision
+01,test-01-sine-100us.pdf,P99,1.859418,1.8594179722441169,2.7755883147406735e-08,Within printed precision
+01,test-01-sine-100us.pdf,Peak,4.013138,4.013137670076745,3.299232549380804e-07,Within printed precision
+02,test-02-sine-50us.pdf,rt mean,0.671,0.6707981474808281,0.00020185251917193003,Within printed precision
+02,test-02-sine-50us.pdf,rt peak,3.428,3.428361258608691,0.000361258608691184,Within printed precision
+02,test-02-sine-50us.pdf,rt mean_pct,1.342,1.3415962949616562,0.00040370503834386007,Within printed precision
+02,test-02-sine-50us.pdf,rt peak_pct,6.857,6.856722517217382,0.000277482782617966,Within printed precision
+02,test-02-sine-50us.pdf,rt margin,46.572,46.57163874139131,0.00036125860869162807,Within printed precision
+02,test-02-sine-50us.pdf,min,0.281,0.28081086816686845,0.00018913183313157278,Within printed precision
+02,test-02-sine-50us.pdf,median,0.479,0.4794614136420571,0.0004614136420570958,Within printed precision
+02,test-02-sine-50us.pdf,P99,1.206,1.2057895245736687,0.00021047542633123584,Within printed precision
+02,test-02-sine-50us.pdf,P999,1.362,1.3623955856667302,0.00039558566673014717,Within printed precision
+02,test-02-sine-50us.pdf,RMSE,9.438e-16,9.442595914581993e-16,4.595914581992133e-19,Floating-point scale
+02,test-02-sine-50us.pdf,max error,4.469e-15,4.468647674116255e-15,3.5232588374477074e-19,Within printed precision
+02,test-02-sine-50us.pdf,jitter mean,0.618,0.6176357899487369,0.0003642100512630808,Within printed precision
+02,test-02-sine-50us.pdf,jitter peak,2.931,2.9307705718844326,0.000229428115567476,Within printed precision
+02,test-02-sine-50us.pdf,jitter mean_pct,1.235,1.2352715798974738,0.00027157989747372824,Within printed precision
+02,test-02-sine-50us.pdf,jitter peak_pct,5.862,5.861541143768865,0.000458856231134952,Within printed precision
+02,test-02-sine-50us.pdf,jitter margin,47.069,47.06922942811557,0.0002294281155670319,Within printed precision
+02,test-02-sine-50us.pdf,Mean,99.981,99.9813244572042,0.0003244572042007121,Within printed precision
+02,test-02-sine-50us.pdf,kHz,10.002,10.001867903120626,0.00013209687937454362,Within printed precision
+02,test-02-sine-50us.pdf,Bias,+49.981,49.9813244572042,0.0003244572042007121,Within printed precision
+02,test-02-sine-50us.pdf,SD,0.856,0.8560863850907326,8.638509073266576e-05,Within printed precision
+02,test-02-sine-50us.pdf,span,0.199963,0.1999626489144084,3.5108559159890973e-07,Within printed precision
+02,test-02-sine-50us.pdf,200 1,200.113,200.1126794258373,0.00032057416268571615,Within printed precision
+02,test-02-sine-50us.pdf,200 2,200.194,200.19385490753913,0.0001450924608548121,Within printed precision
+02,test-02-sine-50us.pdf,200 3,200.320,200.31956521739127,0.000434782608721207,Within printed precision
+02,test-02-sine-50us.pdf,200 median,200.194,200.19385490753913,0.0001450924608548121,Within printed precision
+02,test-02-sine-50us.pdf,200 kHz,4.995,4.995158320228444,0.00015832022844364246,Within printed precision
+02,test-02-sine-50us.pdf,200 error_pct,0.097,0.09692745376956857,7.25462304314306e-05,Within printed precision
+02,test-02-sine-50us.pdf,150 1,149.980,149.97994886000427,5.11399957190406e-05,Within printed precision
+02,test-02-sine-50us.pdf,150 2,150.093,150.0925484351714,0.00045156482858033087,Within printed precision
+02,test-02-sine-50us.pdf,150 3,150.049,150.04886145988507,0.00013854011493208418,Within printed precision
+02,test-02-sine-50us.pdf,150 median,150.049,150.04886145988507,0.00013854011493208418,Within printed precision
+02,test-02-sine-50us.pdf,150 kHz,6.664,6.6644957533872775,0.0004957533872778086,Within printed precision
+02,test-02-sine-50us.pdf,150 error_pct,0.033,0.03257430659004967,0.00042569340995032845,Within printed precision
+02,test-02-sine-50us.pdf,125 1,124.989,124.98886832363829,0.00013167636171829145,Within printed precision
+02,test-02-sine-50us.pdf,125 2,125.163,125.16322834645669,0.0002283464566943394,Within printed precision
+02,test-02-sine-50us.pdf,125 3,125.144,125.1442967109867,0.00029671098668870854,Within printed precision
+02,test-02-sine-50us.pdf,125 median,125.144,125.1442967109867,0.00029671098668870854,Within printed precision
+02,test-02-sine-50us.pdf,125 kHz,7.991,7.9907756588335825,0.0002243411664171191,Within printed precision
+02,test-02-sine-50us.pdf,125 error_pct,0.115,0.11543736878936173,0.0004373687893617223,Within printed precision
+02,test-02-sine-50us.pdf,110 1,109.988,109.98765088207986,0.00034911792013758713,Within printed precision
+02,test-02-sine-50us.pdf,110 2,110.062,110.06170463472112,0.0002953652788733052,Within printed precision
+02,test-02-sine-50us.pdf,110 3,110.058,110.05794773251344,5.226748656639302e-05,Within printed precision
+02,test-02-sine-50us.pdf,110 median,110.058,110.05794773251344,5.226748656639302e-05,Within printed precision
+02,test-02-sine-50us.pdf,110 kHz,9.086,9.086122543647786,0.00012254364778563342,Within printed precision
+02,test-02-sine-50us.pdf,110 error_pct,0.053,0.052679756830409374,0.0003202431695906241,Within printed precision
+02,test-02-sine-50us.pdf,100 1,99.980,99.9803349964362,0.00033499643619450126,Within printed precision
+02,test-02-sine-50us.pdf,100 2,100.047,100.04736693889043,0.00036693889043704075,Within printed precision
+02,test-02-sine-50us.pdf,100 3,100.059,100.0592513521207,0.0002513521206992664,Within printed precision
+02,test-02-sine-50us.pdf,100 median,100.047,100.04736693889043,0.00036693889043704075,Within printed precision
+02,test-02-sine-50us.pdf,100 kHz,9.995,9.995265548675622,0.0002655486756228953,Within printed precision
+02,test-02-sine-50us.pdf,100 error_pct,0.047,0.0473669388904252,0.000366938890425203,Within printed precision
+02,test-02-sine-50us.pdf,90 1,99.991,99.99061518698258,0.00038481301741910556,Within printed precision
+02,test-02-sine-50us.pdf,90 2,100.127,100.12729134303065,0.0002913430306534792,Within printed precision
+02,test-02-sine-50us.pdf,90 3,100.128,100.12781650071125,0.00018349928875238675,Within printed precision
+02,test-02-sine-50us.pdf,90 median,100.127,100.12729134303065,0.0002913430306534792,Within printed precision
+02,test-02-sine-50us.pdf,90 kHz,9.987,9.98728704818404,0.0002870481840400174,Within printed precision
+02,test-02-sine-50us.pdf,90 error_pct,11.253,11.25254593670073,0.0004540632992693361,Within printed precision
+02,test-02-sine-50us.pdf,75 1,100.054,100.05407133721756,7.133721756247269e-05,Within printed precision
+02,test-02-sine-50us.pdf,75 2,100.062,100.06218923142492,0.00018923142492610623,Within printed precision
+02,test-02-sine-50us.pdf,75 3,100.052,100.0523684583747,0.0003684583746945691,Within printed precision
+02,test-02-sine-50us.pdf,75 median,100.054,100.05407133721756,7.133721756247269e-05,Within printed precision
+02,test-02-sine-50us.pdf,75 kHz,9.995,9.994595788407718,0.0004042115922811007,Within printed precision
+02,test-02-sine-50us.pdf,75 error_pct,33.405,33.40542844962342,0.00042844962342059034,Within printed precision
+02,test-02-sine-50us.pdf,50 1,100.058,100.05836410110764,0.00036410110763540615,Within printed precision
+02,test-02-sine-50us.pdf,50 2,100.064,100.06391650099403,8.349900596726911e-05,Within printed precision
+02,test-02-sine-50us.pdf,50 3,100.059,100.05872018283104,0.0002798171689590845,Within printed precision
+02,test-02-sine-50us.pdf,50 median,100.059,100.05872018283104,0.0002798171689590845,Within printed precision
+02,test-02-sine-50us.pdf,50 kHz,9.994,9.99413142775325,0.00013142775324936906,Within printed precision
+02,test-02-sine-50us.pdf,50 error_pct,100.117,100.11744036566208,0.000440365662072395,Within printed precision
+03,test-03-rc.pdf,offline 1ms,0.632120226,0.6321202255875016,4.124983687958661e-10,Within printed precision
+03,test-03-rc.pdf,offline 10ms,0.999954600,0.9999545996589837,3.41016326288468e-10,Within printed precision
+03,test-03-rc.pdf,offline 100ms,1.000000000,0.9999999999999994,5.551115123125783e-16,Within printed precision
+03,test-03-rc.pdf,offline RMSE10,1.425e-07,1.425150949644055e-07,1.5094964405496078e-11,Within printed precision
+03,test-03-rc.pdf,offline RMSE,4.527e-08,4.5269386086626275e-08,6.139133737259283e-13,Within printed precision
+03,test-03-rc.pdf,offline MaxError,3.332e-07,3.3324105608301124e-07,4.1056083011251937e-11,Within printed precision
+03,test-03-rc.pdf,rt 1ms,0.632120226,0.6321202255875016,4.124983687958661e-10,Within printed precision
+03,test-03-rc.pdf,rt 10ms,0.999954600,0.9999545996589837,3.41016326288468e-10,Within printed precision
+03,test-03-rc.pdf,rt 100ms,1.000000000,0.9999999999999994,5.551115123125783e-16,Within printed precision
+03,test-03-rc.pdf,rt RMSE10,1.425e-07,1.425150949644055e-07,1.5094964405496078e-11,Within printed precision
+03,test-03-rc.pdf,rt RMSE,4.527e-08,4.5269386086626275e-08,6.139133737259283e-13,Within printed precision
+03,test-03-rc.pdf,rt MaxError,3.332e-07,3.3324105608301124e-07,4.1056083011251937e-11,Within printed precision
+03,test-03-rc.pdf,jitter 1ms,0.632120226,0.6321202255875016,4.124983687958661e-10,Within printed precision
+03,test-03-rc.pdf,jitter 10ms,0.999954600,0.9999545996589837,3.41016326288468e-10,Within printed precision
+03,test-03-rc.pdf,jitter 100ms,1.000000000,0.9999999999999994,5.551115123125783e-16,Within printed precision
+03,test-03-rc.pdf,jitter RMSE10,1.425e-07,1.425150949644055e-07,1.5094964405496078e-11,Within printed precision
+03,test-03-rc.pdf,jitter RMSE,4.527e-08,4.5269386086626275e-08,6.139133737259283e-13,Within printed precision
+03,test-03-rc.pdf,jitter MaxError,3.332e-07,3.3324105608301124e-07,4.1056083011251937e-11,Within printed precision
+03,test-03-rc.pdf,rt ExecMean,0.475841,0.4758413552541785,3.552541784634933e-07,Within printed precision
+03,test-03-rc.pdf,rt ExecP99,1.283151,1.2831507072885837,2.9271141621656227e-07,Within printed precision
+03,test-03-rc.pdf,rt ExecMax,2.942065,2.9420647305420147,2.694579852580148e-07,Within printed precision
+03,test-03-rc.pdf,jitter ExecMean,0.496325,0.4963254712957283,4.71295728277088e-07,Within printed precision
+03,test-03-rc.pdf,jitter ExecP99,1.344106,1.344106152794175,1.527941748680206e-07,Within printed precision
+03,test-03-rc.pdf,jitter ExecMax,3.286965,3.2869645297951697,4.702048301830075e-07,Within printed precision
+03,test-03-rc.pdf,Min,85.435615,85.43561537338596,3.733859585963728e-07,Within printed precision
+03,test-03-rc.pdf,Mean,99.996813,99.9968134576377,4.5763769662698905e-07,Within printed precision
+03,test-03-rc.pdf,Max,114.144087,114.14408703068479,3.0684788043799927e-08,Within printed precision
+03,test-03-rc.pdf,RMS,0.914437,0.9144372177460497,2.1774604963553656e-07,Within printed precision
+03,test-03-rc.pdf,P99,2.212034,2.2120336506780376,3.493219624672861e-07,Within printed precision
+03,test-03-rc.pdf,Peak,14.564385,14.564384626614043,3.7338595682001596e-07,Within printed precision
+04,test-04-rl.pdf,offline 1ms,0.063212023,0.06321202255875008,4.4124992548688624e-10,Within printed precision
+04,test-04-rl.pdf,offline 10ms,0.099995460,0.09999545996589822,3.410177695784e-11,Within printed precision
+04,test-04-rl.pdf,offline 100ms,0.100000000,0.09999999999999978,2.220446049250313e-16,Within printed precision
+04,test-04-rl.pdf,offline RMSE10,1.425e-08,1.4251509563245047e-08,1.5095632450465337e-12,Within printed precision
+04,test-04-rl.pdf,offline RMSE,4.527e-09,4.526938629897555e-09,6.137010244487147e-14,Within printed precision
+04,test-04-rl.pdf,offline MaxError,3.332e-08,3.332410568324118e-08,4.105683241175385e-12,Within printed precision
+04,test-04-rl.pdf,rt 1ms,0.063212023,0.06321202255875008,4.4124992548688624e-10,Within printed precision
+04,test-04-rl.pdf,rt 10ms,0.099995460,0.09999545996589822,3.410177695784e-11,Within printed precision
+04,test-04-rl.pdf,rt 100ms,0.100000000,0.09999999999999978,2.220446049250313e-16,Within printed precision
+04,test-04-rl.pdf,rt RMSE10,1.425e-08,1.4251509563245047e-08,1.5095632450465337e-12,Within printed precision
+04,test-04-rl.pdf,rt RMSE,4.527e-09,4.526938629897555e-09,6.137010244487147e-14,Within printed precision
+04,test-04-rl.pdf,rt MaxError,3.332e-08,3.332410568324118e-08,4.105683241175385e-12,Within printed precision
+04,test-04-rl.pdf,jitter 1ms,0.063212023,0.06321202255875008,4.4124992548688624e-10,Within printed precision
+04,test-04-rl.pdf,jitter 10ms,0.099995460,0.09999545996589822,3.410177695784e-11,Within printed precision
+04,test-04-rl.pdf,jitter 100ms,0.100000000,0.09999999999999978,2.220446049250313e-16,Within printed precision
+04,test-04-rl.pdf,jitter RMSE10,1.425e-08,1.4251509563245047e-08,1.5095632450465337e-12,Within printed precision
+04,test-04-rl.pdf,jitter RMSE,4.527e-09,4.526938629897555e-09,6.137010244487147e-14,Within printed precision
+04,test-04-rl.pdf,jitter MaxError,3.332e-08,3.332410568324118e-08,4.105683241175385e-12,Within printed precision
+04,test-04-rl.pdf,rt ExecMean,0.480972,0.4809724149074972,4.149074971926403e-07,Within printed precision
+04,test-04-rl.pdf,rt ExecP99,1.097198,1.0971980191006412,1.9100641290847875e-08,Within printed precision
+04,test-04-rl.pdf,rt ExecMax,2.972928,2.9729282472537064,2.472537063979985e-07,Within printed precision
+04,test-04-rl.pdf,jitter ExecMean,0.544723,0.5447225518513321,4.48148667842041e-07,Within printed precision
+04,test-04-rl.pdf,jitter ExecP99,1.537003,1.5370031322422484,1.322422484850705e-07,Within printed precision
+04,test-04-rl.pdf,jitter ExecMax,3.423536,3.4235355912444057,4.087555942611232e-07,Within printed precision
+04,test-04-rl.pdf,Min,86.567535,86.56753484878598,1.5121402441309328e-07,Within printed precision
+04,test-04-rl.pdf,Mean,99.997874,99.99787439102467,3.9102467042084754e-07,Within printed precision
+04,test-04-rl.pdf,Max,114.107822,114.10782239855075,3.9855075328887324e-07,Within printed precision
+04,test-04-rl.pdf,RMS,1.219472,1.2194718575271335,1.4247286639346157e-07,Within printed precision
+04,test-04-rl.pdf,P99,4.674171,4.674170696346209,3.036537910006132e-07,Within printed precision
+04,test-04-rl.pdf,Peak,14.107822,14.107822398550752,3.985507515125164e-07,Within printed precision
+05,test-05-rlc.pdf,RMSE10_uV,87.3138,87.31381105151264,1.105151264368942e-05,Within printed precision
+05,test-05-rlc.pdf,RMSE10_uV,87.3138,87.31381105151264,1.105151264368942e-05,Within printed precision
+05,test-05-rlc.pdf,RMSE10_uV,87.3138,87.31381105151264,1.105151264368942e-05,Within printed precision
+05,test-05-rlc.pdf,Max_mV,0.2010,0.20095056942337486,4.943057662515349e-05,Within printed precision
+05,test-05-rlc.pdf,Max_mV,0.2010,0.20095056942337486,4.943057662515349e-05,Within printed precision
+05,test-05-rlc.pdf,Max_mV,0.2010,0.20095056942337486,4.943057662515349e-05,Within printed precision
+05,test-05-rlc.pdf,RT mean,0.5495,0.549476384172767,2.3615827232981168e-05,Within printed precision
+05,test-05-rlc.pdf,pooled mean,0.5185,0.5184698271172627,3.0172882737211637e-05,Within printed precision
+05,test-05-rlc.pdf,RT max,3.4854,3.485361011334357,3.898866564266967e-05,Within printed precision
+05,test-05-rlc.pdf,pooled max,3.6621,3.662059632453589,4.036754641134621e-05,Within printed precision
+05,test-05-rlc.pdf,jitter-1 Mean,100.1987,100.19869771519002,2.2848099803240984e-06,Within printed precision
+05,test-05-rlc.pdf,jitter-2 Mean,100.0001,100.00014016290187,4.0162901868256995e-05,Within printed precision
+05,test-05-rlc.pdf,jitter-3 Mean,100.0001,100.00014942221826,4.94222182538806e-05,Within printed precision
+05,test-05-rlc.pdf,jitter-4 Mean,99.9992,99.99918491009424,1.508990575871394e-05,Within printed precision
+05,test-05-rlc.pdf,jitter-1 Min,64.3476,64.34761925596874,1.9255968737752482e-05,Within printed precision
+05,test-05-rlc.pdf,jitter-2 Min,97.3540,97.35399574940796,4.250592041898926e-06,Within printed precision
+05,test-05-rlc.pdf,jitter-3 Min,89.6240,89.62400978271279,9.782712794503823e-06,Within printed precision
+05,test-05-rlc.pdf,jitter-4 Min,83.7266,83.72659685164375,3.1483562565881584e-06,Within printed precision
+05,test-05-rlc.pdf,jitter-1 Max,337.1155,337.1155059754202,5.9754202084150165e-06,Within printed precision
+05,test-05-rlc.pdf,jitter-2 Max,102.3918,102.3918354755432,3.547554319993651e-05,Within printed precision
+05,test-05-rlc.pdf,jitter-3 Max,109.5014,109.50144724408695,4.724408694301019e-05,Within printed precision
+05,test-05-rlc.pdf,jitter-4 Max,117.0493,117.04933332175315,3.3321753150517e-05,Within printed precision
+05,test-05-rlc.pdf,jitter-1 RMS,7.6485,7.648464137867344,3.5862132656383494e-05,Within printed precision
+05,test-05-rlc.pdf,jitter-2 RMS,0.5279,0.5279473119959213,4.73119959212287e-05,Within printed precision
+05,test-05-rlc.pdf,jitter-3 RMS,0.9080,0.9080214508559037,2.1450855903659694e-05,Within printed precision
+05,test-05-rlc.pdf,jitter-4 RMS,1.5005,1.5004894727157754,1.0527284224570721e-05,Within printed precision
+05,test-05-rlc.pdf,jitter-1 P99,4.3062,4.306199139286846,8.607131531945811e-07,Within printed precision
+05,test-05-rlc.pdf,jitter-2 P99,1.6766,1.6765532843855198,4.671561448033046e-05,Within printed precision
+05,test-05-rlc.pdf,jitter-3 P99,2.4042,2.404181230737393,1.876926260679923e-05,Within printed precision
+05,test-05-rlc.pdf,jitter-4 P99,3.2460,3.2460074125753096,7.412575309562186e-06,Within printed precision
+05,test-05-rlc.pdf,jitter-1 Peak,237.1155,237.1155059754202,5.9754202084150165e-06,Within printed precision
+05,test-05-rlc.pdf,jitter-2 Peak,2.6460,2.6460042505920427,4.250592042787105e-06,Within printed precision
+05,test-05-rlc.pdf,jitter-3 Peak,10.3760,10.37599021728721,9.782712789174752e-06,Within printed precision
+05,test-05-rlc.pdf,jitter-4 Peak,17.0493,17.049333321753153,3.332175315406971e-05,Within printed precision
+06,test-06-buck.pdf,rt ExecMean,0.5572,0.5571562155090103,4.378449098974002e-05,Within printed precision
+06,test-06-buck.pdf,jitter ExecMean,0.5077,0.5076991202284065,8.797715935759953e-07,Within printed precision
+06,test-06-buck.pdf,rt ExecP99,1.2863,1.2862733685840988,2.663141590120155e-05,Within printed precision
+06,test-06-buck.pdf,jitter ExecP99,1.2076,1.207569179264616,3.082073538407393e-05,Within printed precision
+06,test-06-buck.pdf,rt ExecMax,17.6359,17.635911285157864,1.1285157864193707e-05,Within printed precision
+06,test-06-buck.pdf,jitter ExecMax,4.1266,4.126568671378379,3.132862162047445e-05,Within printed precision
+06,test-06-buck.pdf,rt compute %,0.5572,0.5571562155090103,4.378449098974002e-05,Within printed precision
+06,test-06-buck.pdf,jitter compute %,0.5077,0.5076991202284065,8.797715935759953e-07,Within printed precision
+06,test-06-buck.pdf,rt margin,82.3641,82.36408871484214,1.1285157853535566e-05,Within printed precision
+06,test-06-buck.pdf,jitter margin,95.8734,95.87343132862162,3.132862161692174e-05,Within printed precision
+06,test-06-buck.pdf,Mean,99.9983,99.99830913308563,9.133085626444881e-06,Within printed precision
+06,test-06-buck.pdf,Min,84.1610,84.1610131122987,1.3112298702822045e-05,Within printed precision
+06,test-06-buck.pdf,Max,116.8418,116.8417703126673,2.968733271302426e-05,Within printed precision
+06,test-06-buck.pdf,RMS,1.1647,1.164696458551832,3.5414481680540177e-06,Within printed precision
+06,test-06-buck.pdf,P99,2.1776,2.1776371631756035,3.7163175603538434e-05,Within printed precision
+06,test-06-buck.pdf,Peak,16.8418,16.841770312667293,2.9687332705918834e-05,Within printed precision
+06,test-06-buck.pdf,offline VMean,6.000,6.0,0.0,Within printed precision
+06,test-06-buck.pdf,rt VMean,6.000,6.0,0.0,Within printed precision
+06,test-06-buck.pdf,jitter VMean,6.000,6.0,0.0,Within printed precision
+06,test-06-buck.pdf,offline IMean,1.200,1.1999999999999997,2.220446049250313e-16,Within printed precision
+06,test-06-buck.pdf,rt IMean,1.200,1.1999999999999997,2.220446049250313e-16,Within printed precision
+06,test-06-buck.pdf,jitter IMean,1.200,1.1999999999999997,2.220446049250313e-16,Within printed precision
+06,test-06-buck.pdf,offline VRipple,337.011,337.01093354623436,6.645376566893901e-05,Within printed precision
+06,test-06-buck.pdf,rt VRipple,337.011,337.01093354623436,6.645376566893901e-05,Within printed precision
+06,test-06-buck.pdf,jitter VRipple,337.011,337.01093354623436,6.645376566893901e-05,Within printed precision
+06,test-06-buck.pdf,offline IRipple,305.351,305.35106527874257,6.527874256789801e-05,Within printed precision
+06,test-06-buck.pdf,rt IRipple,305.351,305.35106527874257,6.527874256789801e-05,Within printed precision
+06,test-06-buck.pdf,jitter IRipple,305.351,305.35106527874257,6.527874256789801e-05,Within printed precision
+06,test-06-buck.pdf,offline VRMSE,0.1255,0.1255188596056112,1.885960561121003e-05,Within printed precision
+06,test-06-buck.pdf,rt VRMSE,0.1255,0.1255188596056112,1.885960561121003e-05,Within printed precision
+06,test-06-buck.pdf,jitter VRMSE,0.1255,0.1255188596056112,1.885960561121003e-05,Within printed precision
+06,test-06-buck.pdf,offline IRMSE,10.874,10.874095396932493,9.539693249216441e-05,Within printed precision
+06,test-06-buck.pdf,rt IRMSE,10.874,10.874095396932493,9.539693249216441e-05,Within printed precision
+06,test-06-buck.pdf,jitter IRMSE,10.874,10.874095396932493,9.539693249216441e-05,Within printed precision
+07,test-07-boost.pdf,rt ExecMean,0.5211,0.5210610853896369,3.8914610363094404e-05,Within printed precision
+07,test-07-boost.pdf,jitter ExecMean,0.5160,0.5160332765895804,3.327658958041102e-05,Within printed precision
+07,test-07-boost.pdf,rt ExecP99,1.2500,1.2500077127211997,7.71272119970412e-06,Within printed precision
+07,test-07-boost.pdf,jitter ExecP99,1.3866,1.386582629481479,1.7370518521131473e-05,Within printed precision
+07,test-07-boost.pdf,rt ExecMax,2.9043,2.9043389078287625,3.890782876236898e-05,Within printed precision
+07,test-07-boost.pdf,jitter ExecMax,2.9483,2.948320660683768,2.0660683767825816e-05,Within printed precision
+07,test-07-boost.pdf,rt compute %,0.5211,0.5210610853896369,3.8914610363094404e-05,Within printed precision
+07,test-07-boost.pdf,jitter compute %,0.5160,0.5160332765895804,3.327658958041102e-05,Within printed precision
+07,test-07-boost.pdf,rt margin,97.0957,97.09566109217124,3.8907828752599016e-05,Within printed precision
+07,test-07-boost.pdf,jitter margin,97.0517,97.05167933931624,2.066068375938812e-05,Within printed precision
+07,test-07-boost.pdf,Mean,100.0002,100.00024664504036,4.664504035645223e-05,Within printed precision
+07,test-07-boost.pdf,Min,89.7853,89.78527620984167,2.3790158337533285e-05,Within printed precision
+07,test-07-boost.pdf,Max,110.2731,110.2730569432775,4.305672250382031e-05,Within printed precision
+07,test-07-boost.pdf,RMS,0.9556,0.9556397332143438,3.973321434380672e-05,Within printed precision
+07,test-07-boost.pdf,P99,1.9678,1.9677593249944039,4.067500559612469e-05,Within printed precision
+07,test-07-boost.pdf,Peak,10.2731,10.273056943277496,4.305672250382031e-05,Within printed precision
+07,test-07-boost.pdf,offline VMean,23.783,23.783022548284922,2.2548284920986816e-05,Within printed precision
+07,test-07-boost.pdf,rt VMean,23.783,23.783022548284922,2.2548284920986816e-05,Within printed precision
+07,test-07-boost.pdf,jitter VMean,23.783,23.783022548284922,2.2548284920986816e-05,Within printed precision
+07,test-07-boost.pdf,offline IMean,2.367,2.3670786209957777,7.862099577771176e-05,Within printed precision
+07,test-07-boost.pdf,rt IMean,2.367,2.3670786209957777,7.862099577771176e-05,Within printed precision
+07,test-07-boost.pdf,jitter IMean,2.367,2.3670786209957777,7.862099577771176e-05,Within printed precision
+07,test-07-boost.pdf,offline VRipple,5.3597,5.359722099031654,2.2099031653510792e-05,Within printed precision
+07,test-07-boost.pdf,rt VRipple,5.3597,5.359722099031654,2.2099031653510792e-05,Within printed precision
+07,test-07-boost.pdf,jitter VRipple,5.3597,5.359722099031654,2.2099031653510792e-05,Within printed precision
+07,test-07-boost.pdf,offline IRipple,600.197,600.1971050363793,0.00010503637929559773,Within printed precision
+07,test-07-boost.pdf,rt IRipple,600.197,600.1971050363793,0.00010503637929559773,Within printed precision
+07,test-07-boost.pdf,jitter IRipple,600.197,600.1971050363793,0.00010503637929559773,Within printed precision
+07,test-07-boost.pdf,offline VRMSE,0.8613,0.8612649260831313,3.507391686863315e-05,Within printed precision
+07,test-07-boost.pdf,rt VRMSE,0.8613,0.8612649260831313,3.507391686863315e-05,Within printed precision
+07,test-07-boost.pdf,jitter VRMSE,0.8613,0.8612649260831313,3.507391686863315e-05,Within printed precision
+07,test-07-boost.pdf,offline IRMSE,67.134,67.1337310298495,0.00026897015050053596,Within printed precision
+07,test-07-boost.pdf,rt IRMSE,67.134,67.1337310298495,0.00026897015050053596,Within printed precision
+07,test-07-boost.pdf,jitter IRMSE,67.134,67.1337310298495,0.00026897015050053596,Within printed precision
+08,test-08-buck-boost.pdf,rt ExecMean,0.5366,0.5365688971243718,3.110287562813063e-05,Within printed precision
+08,test-08-buck-boost.pdf,jitter ExecMean,0.4887,0.4887499292351922,4.992923519220316e-05,Within printed precision
+08,test-08-buck-boost.pdf,rt ExecP99,1.3025,1.3024771722675217,2.2827732478303275e-05,Within printed precision
+08,test-08-buck-boost.pdf,jitter ExecP99,1.0293,1.029327338746963,2.733874696292382e-05,Within printed precision
+08,test-08-buck-boost.pdf,rt ExecMax,3.1482,3.1481675727793177,3.242722068241832e-05,Within printed precision
+08,test-08-buck-boost.pdf,jitter ExecMax,3.0440,3.0440002633858843,2.6338588421381814e-07,Within printed precision
+08,test-08-buck-boost.pdf,rt compute %,0.5366,0.5365688971243718,3.110287562813063e-05,Within printed precision
+08,test-08-buck-boost.pdf,jitter compute %,0.4887,0.4887499292351922,4.992923519220316e-05,Within printed precision
+08,test-08-buck-boost.pdf,rt margin,96.8518,96.85183242722069,3.242722068819148e-05,Within printed precision
+08,test-08-buck-boost.pdf,jitter margin,96.9560,96.95599973661412,2.633858855460858e-07,Within printed precision
+08,test-08-buck-boost.pdf,Mean,99.9995,99.99945188705018,4.811294981266201e-05,Within printed precision
+08,test-08-buck-boost.pdf,Min,97.9489,97.94890682749205,6.827492057936979e-06,Within printed precision
+08,test-08-buck-boost.pdf,Max,102.5354,102.53535487960222,4.512039777182508e-05,Within printed precision
+08,test-08-buck-boost.pdf,RMS,0.5447,0.5446847403253926,1.5259674607359663e-05,Within printed precision
+08,test-08-buck-boost.pdf,P99,1.6221,1.622078179744264,2.1820255736049177e-05,Within printed precision
+08,test-08-buck-boost.pdf,Peak,2.5354,2.535354879602224,4.5120397776265975e-05,Within printed precision
+08,test-08-buck-boost.pdf,offline VMean,-11.834,-11.834412079061359,0.0004120790613590941,Within printed precision
+08,test-08-buck-boost.pdf,rt VMean,-11.834,-11.834412079061359,0.0004120790613590941,Within printed precision
+08,test-08-buck-boost.pdf,jitter VMean,-11.834,-11.834412079061359,0.0004120790613590941,Within printed precision
+08,test-08-buck-boost.pdf,offline IMean,1.178,1.1779553811014167,4.4618898583204114e-05,Within printed precision
+08,test-08-buck-boost.pdf,rt IMean,1.178,1.1779553811014167,4.4618898583204114e-05,Within printed precision
+08,test-08-buck-boost.pdf,jitter IMean,1.178,1.1779553811014167,4.4618898583204114e-05,Within printed precision
+08,test-08-buck-boost.pdf,offline VRipple,2.6540,2.653998497779309,1.5022206909520719e-06,Within printed precision
+08,test-08-buck-boost.pdf,rt VRipple,2.6540,2.653998497779309,1.5022206909520719e-06,Within printed precision
+08,test-08-buck-boost.pdf,jitter VRipple,2.6540,2.653998497779309,1.5022206909520719e-06,Within printed precision
+08,test-08-buck-boost.pdf,offline IRipple,600.100,600.0995985327024,0.00040146729759271693,Within printed precision
+08,test-08-buck-boost.pdf,rt IRipple,600.100,600.0995985327024,0.00040146729759271693,Within printed precision
+08,test-08-buck-boost.pdf,jitter IRipple,600.100,600.0995985327024,0.00040146729759271693,Within printed precision
+08,test-08-buck-boost.pdf,offline VRMSE,0.6323,0.6323093028577011,9.30285770117667e-06,Within printed precision
+08,test-08-buck-boost.pdf,rt VRMSE,0.6323,0.6323093028577011,9.30285770117667e-06,Within printed precision
+08,test-08-buck-boost.pdf,jitter VRMSE,0.6323,0.6323093028577011,9.30285770117667e-06,Within printed precision
+08,test-08-buck-boost.pdf,offline IRMSE,32.951,32.951444830877804,0.0004448308778037813,Within printed precision
+08,test-08-buck-boost.pdf,rt IRMSE,32.951,32.951444830877804,0.0004448308778037813,Within printed precision
+08,test-08-buck-boost.pdf,jitter IRMSE,32.951,32.951444830877804,0.0004448308778037813,Within printed precision
+09,test-09-single-phase-inverter.pdf,rt ExecMean,0.4418,0.44175182945819724,4.817054180278335e-05,Within printed precision
+09,test-09-single-phase-inverter.pdf,jitter ExecMean,0.6102,0.6101856139726659,1.4386027334056806e-05,Within printed precision
+09,test-09-single-phase-inverter.pdf,rt ExecP99,1.0910,1.091025315758303,2.53157583030017e-05,Within printed precision
+09,test-09-single-phase-inverter.pdf,jitter ExecP99,1.3696,1.3695685540813207,3.1445918679207097e-05,Within printed precision
+09,test-09-single-phase-inverter.pdf,rt ExecMax,3.2962,3.296223584808677,2.3584808677146185e-05,Within printed precision
+09,test-09-single-phase-inverter.pdf,jitter ExecMax,3.3132,3.3131985190001076,1.4809998925002787e-06,Within printed precision
+09,test-09-single-phase-inverter.pdf,rt compute %,0.4418,0.44175182945819724,4.817054180278335e-05,Within printed precision
+09,test-09-single-phase-inverter.pdf,jitter compute %,0.6102,0.6101856139726659,1.4386027334056806e-05,Within printed precision
+09,test-09-single-phase-inverter.pdf,rt margin,96.7038,96.70377641519133,2.3584808673149382e-05,Within printed precision
+09,test-09-single-phase-inverter.pdf,jitter margin,96.6868,96.68680148099989,1.480999884506673e-06,Within printed precision
+09,test-09-single-phase-inverter.pdf,Mean,99.9945,99.99446783036763,3.216963237662185e-05,Within printed precision
+09,test-09-single-phase-inverter.pdf,Min,83.4480,83.44800489716586,4.8971658657137596e-06,Within printed precision
+09,test-09-single-phase-inverter.pdf,Max,116.3639,116.3639454701687,4.547016870048992e-05,Within printed precision
+09,test-09-single-phase-inverter.pdf,RMS,1.8255,1.8255122030417048,1.2203041704905715e-05,Within printed precision
+09,test-09-single-phase-inverter.pdf,P99,11.4950,11.495007889634252,7.889634252578048e-06,Within printed precision
+09,test-09-single-phase-inverter.pdf,Peak,16.5520,16.55199510283414,4.897165858608332e-06,Within printed precision
+09,test-09-single-phase-inverter.pdf,offline Vrms,12.000000,12.0,0.0,Within printed precision
+09,test-09-single-phase-inverter.pdf,rt Vrms,12.000000,12.0,0.0,Within printed precision
+09,test-09-single-phase-inverter.pdf,jitter Vrms,12.000000,12.0,0.0,Within printed precision
+09,test-09-single-phase-inverter.pdf,offline V50,6.603069,6.603068883711759,1.162882403704657e-07,Within printed precision
+09,test-09-single-phase-inverter.pdf,rt V50,6.603069,6.603068883711759,1.162882403704657e-07,Within printed precision
+09,test-09-single-phase-inverter.pdf,jitter V50,6.603069,6.603068883711759,1.162882403704657e-07,Within printed precision
+09,test-09-single-phase-inverter.pdf,offline Irms,0.573971,0.5739705143678512,4.85632148827797e-07,Within printed precision
+09,test-09-single-phase-inverter.pdf,rt Irms,0.573971,0.5739705143678512,4.85632148827797e-07,Within printed precision
+09,test-09-single-phase-inverter.pdf,jitter Irms,0.573971,0.5739705143678512,4.85632148827797e-07,Within printed precision
+09,test-09-single-phase-inverter.pdf,offline I50,0.559127,0.5591266244630593,3.755369407665299e-07,Within printed precision
+09,test-09-single-phase-inverter.pdf,rt I50,0.559127,0.5591266244630593,3.755369407665299e-07,Within printed precision
+09,test-09-single-phase-inverter.pdf,jitter I50,0.559127,0.5591266244630593,3.755369407665299e-07,Within printed precision
+09,test-09-single-phase-inverter.pdf,offline Lag_deg,33.0494,33.04940884732586,8.847325858596378e-06,Within printed precision
+09,test-09-single-phase-inverter.pdf,rt Lag_deg,33.0494,33.04940884732586,8.847325858596378e-06,Within printed precision
+09,test-09-single-phase-inverter.pdf,jitter Lag_deg,33.0494,33.04940884732586,8.847325858596378e-06,Within printed precision
+09,test-09-single-phase-inverter.pdf,offline IRMSE,17.067,17.066941641313292,5.835868670800437e-05,Within printed precision
+09,test-09-single-phase-inverter.pdf,rt IRMSE,17.067,17.066941641313292,5.835868670800437e-05,Within printed precision
+09,test-09-single-phase-inverter.pdf,jitter IRMSE,17.067,17.066941641313292,5.835868670800437e-05,Within printed precision
+09,test-09-single-phase-inverter.pdf,offline IMaxErr,32.630,32.629804302963805,0.0001956970361973731,Within printed precision
+09,test-09-single-phase-inverter.pdf,rt IMaxErr,32.630,32.629804302963805,0.0001956970361973731,Within printed precision
+09,test-09-single-phase-inverter.pdf,jitter IMaxErr,32.630,32.629804302963805,0.0001956970361973731,Within printed precision
+10,test-10-three-phase-inverter.pdf,rt ExecMean,0.5801,0.5801237771075602,2.3777107560296606e-05,Within printed precision
+10,test-10-three-phase-inverter.pdf,jitter ExecMean,0.5367,0.5366934079787854,6.592021214557597e-06,Within printed precision
+10,test-10-three-phase-inverter.pdf,rt ExecP99,1.3480,1.3479640923831366,3.59076168634509e-05,Within printed precision
+10,test-10-three-phase-inverter.pdf,jitter ExecP99,1.1998,1.1998192121670161,1.9212167016169346e-05,Within printed precision
+10,test-10-three-phase-inverter.pdf,rt ExecMax,4.3433,4.3432683892528186,3.161074718160961e-05,Within printed precision
+10,test-10-three-phase-inverter.pdf,jitter ExecMax,6.9597,6.9597230184864864,2.3018486486670042e-05,Within printed precision
+10,test-10-three-phase-inverter.pdf,Mean,99.9935,99.99346553766242,3.4462337580976055e-05,Within printed precision
+10,test-10-three-phase-inverter.pdf,Min,87.5760,87.57600025734169,2.5734169639690663e-07,Within printed precision
+10,test-10-three-phase-inverter.pdf,Max,113.9265,113.92649923786664,7.621333679708187e-07,Within printed precision
+10,test-10-three-phase-inverter.pdf,RMS,0.8217,0.8217168250124598,1.6825012459809052e-05,Within printed precision
+10,test-10-three-phase-inverter.pdf,P99,1.8872,1.8871951372861702,4.862713829822951e-06,Within printed precision
+10,test-10-three-phase-inverter.pdf,Peak,13.9265,13.926499237866636,7.62133364418105e-07,Within printed precision
+10,test-10-three-phase-inverter.pdf,A Vrms,4.613025,4.613025037868319,3.786831825891568e-08,Within printed precision
+10,test-10-three-phase-inverter.pdf,B Vrms,4.481071,4.481071300481616,3.0048161558937636e-07,Within printed precision
+10,test-10-three-phase-inverter.pdf,C Vrms,4.481071,4.481071300481616,3.0048161558937636e-07,Within printed precision
+10,test-10-three-phase-inverter.pdf,A V50,3.344919,3.344919138746963,1.3874696280780086e-07,Within printed precision
+10,test-10-three-phase-inverter.pdf,B V50,3.192818,3.1928175627216984,4.3727830156825576e-07,Within printed precision
+10,test-10-three-phase-inverter.pdf,C V50,3.192818,3.1928175627216984,4.3727830156825576e-07,Within printed precision
+10,test-10-three-phase-inverter.pdf,A LineRMS,7.914544,7.914543574963751,4.250362488633641e-07,Within printed precision
+10,test-10-three-phase-inverter.pdf,B LineRMS,7.683749,7.683749084919419,8.491941905219846e-08,Within printed precision
+10,test-10-three-phase-inverter.pdf,C LineRMS,7.914544,7.914543574963751,4.250362488633641e-07,Within printed precision
+10,test-10-three-phase-inverter.pdf,A Line50,5.707105,5.707105402770792,4.0277079182970965e-07,Within printed precision
+10,test-10-three-phase-inverter.pdf,B Line50,5.439472,5.439471657297314,3.427026866731353e-07,Within printed precision
+10,test-10-three-phase-inverter.pdf,C Line50,5.707105,5.707105402770792,4.0277079182970965e-07,Within printed precision
+10,test-10-three-phase-inverter.pdf,A Irms,0.284775,0.28477455962996107,4.40370038934379e-07,Within printed precision
+10,test-10-three-phase-inverter.pdf,B Irms,0.271837,0.27183705219580245,5.219580245796607e-08,Within printed precision
+10,test-10-three-phase-inverter.pdf,C Irms,0.271837,0.27183705219580145,5.2195801458765345e-08,Within printed precision
+10,test-10-three-phase-inverter.pdf,A I50,0.283237,0.28323698875274583,1.12472541835551e-08,Within printed precision
+10,test-10-three-phase-inverter.pdf,B I50,0.270358,0.27035751675627656,4.832437234258968e-07,Within printed precision
+10,test-10-three-phase-inverter.pdf,C I50,0.270358,0.27035751675627556,4.832437244250976e-07,Within printed precision
+10,test-10-three-phase-inverter.pdf,A Voffset,+40.0,40.0,0.0,Within printed precision
+10,test-10-three-phase-inverter.pdf,B Voffset,-20.0,-20.0,0.0,Within printed precision
+10,test-10-three-phase-inverter.pdf,C Voffset,-20.0,-20.0,0.0,Within printed precision
+10,test-10-three-phase-inverter.pdf,A Ioffset,+4.0,4.000000000000732,7.318590178329032e-13,Within printed precision
+10,test-10-three-phase-inverter.pdf,B Ioffset,-2.0,-1.999999999999389,6.110667527536862e-13,Within printed precision
+10,test-10-three-phase-inverter.pdf,C Ioffset,-2.0,-2.000000000002189,2.1889157153509586e-12,Within printed precision
+10,test-10-three-phase-inverter.pdf,A Lag_deg,33.0494,33.04940884732592,8.847325922545224e-06,Within printed precision
+10,test-10-three-phase-inverter.pdf,B Lag_deg,33.0494,33.04940884732626,8.847326263605737e-06,Within printed precision
+10,test-10-three-phase-inverter.pdf,C Lag_deg,33.0494,33.04940884732591,8.84732590833437e-06,Within printed precision
+11,test-11-pq.pdf,rt ExecMean,0.5864,0.5864122186375675,1.2218637567507074e-05,Within printed precision
+11,test-11-pq.pdf,jitter ExecMean,0.5771,0.5770883502389654,1.1649761034515649e-05,Within printed precision
+11,test-11-pq.pdf,rt ExecP99,1.2747,1.2746632401928686,3.675980713135907e-05,Within printed precision
+11,test-11-pq.pdf,jitter ExecP99,1.3264,1.3263596306849523,4.03693150476947e-05,Within printed precision
+11,test-11-pq.pdf,rt ExecMax,8.5515,8.551508892891986,8.892891985468054e-06,Within printed precision
+11,test-11-pq.pdf,jitter ExecMax,4.0493,4.049293392573955,6.6074260445248e-06,Within printed precision
+11,test-11-pq.pdf,Mean,99.9953,99.99525485004375,4.514995625015672e-05,Within printed precision
+11,test-11-pq.pdf,Min,92.1685,92.16849154403822,8.455961776121512e-06,Within printed precision
+11,test-11-pq.pdf,Max,108.1388,108.13881826651078,1.8266510778630618e-05,Within printed precision
+11,test-11-pq.pdf,RMS,0.6983,0.6982913664345124,8.63356548763683e-06,Within printed precision
+11,test-11-pq.pdf,P99,2.1210,2.1209862763853664,1.3723614633587289e-05,Within printed precision
+11,test-11-pq.pdf,Peak,8.1388,8.138818266510782,1.826651078218333e-05,Within printed precision
+11,test-11-pq.pdf,offline P,2.190045,2.190044872602948,1.2739705201880724e-07,Within printed precision
+11,test-11-pq.pdf,rt P,2.190045,2.190044872602948,1.2739705201880724e-07,Within printed precision
+11,test-11-pq.pdf,jitter P,2.190045,2.190044872602948,1.2739705201880724e-07,Within printed precision
+11,test-11-pq.pdf,offline Q,1.473330,1.4733295667478132,4.3325218679335364e-07,Within printed precision
+11,test-11-pq.pdf,rt Q,1.473330,1.4733295667478132,4.3325218679335364e-07,Within printed precision
+11,test-11-pq.pdf,jitter Q,1.473330,1.4733295667478132,4.3325218679335364e-07,Within printed precision
+11,test-11-pq.pdf,offline Ptime,2.287267,2.2872667256159964,2.743840035179801e-07,Within printed precision
+11,test-11-pq.pdf,rt Ptime,2.287267,2.2872667256159964,2.743840035179801e-07,Within printed precision
+11,test-11-pq.pdf,jitter Ptime,2.287267,2.2872667256159964,2.743840035179801e-07,Within printed precision
+11,test-11-pq.pdf,offline Qtime,1.437103,1.4371025867689908,4.1323100918866373e-07,Within printed precision
+11,test-11-pq.pdf,rt Qtime,1.437103,1.4371025867689908,4.1323100918866373e-07,Within printed precision
+11,test-11-pq.pdf,jitter Qtime,1.437103,1.4371025867689908,4.1323100918866373e-07,Within printed precision
+11,test-11-pq.pdf,offline P1,2.241189,2.2411885114051895,4.885948103883209e-07,Within printed precision
+11,test-11-pq.pdf,rt P1,2.241189,2.2411885114051895,4.885948103883209e-07,Within printed precision
+11,test-11-pq.pdf,jitter P1,2.241189,2.2411885114051895,4.885948103883209e-07,Within printed precision
+11,test-11-pq.pdf,offline Q1,1.458194,1.4581941303064851,1.3030648515766075e-07,Within printed precision
+11,test-11-pq.pdf,rt Q1,1.458194,1.4581941303064858,1.3030648582379456e-07,Within printed precision
+11,test-11-pq.pdf,jitter Q1,1.458194,1.4581941303064858,1.3030648582379456e-07,Within printed precision
+11,test-11-pq.pdf,offline PF,0.838201,0.8382005882945545,4.1170544551327737e-07,Within printed precision
+11,test-11-pq.pdf,rt PF,0.838201,0.8382005882945543,4.1170544562429967e-07,Within printed precision
+11,test-11-pq.pdf,jitter PF,0.838201,0.8382005882945543,4.1170544562429967e-07,Within printed precision
+11,test-11-pq.pdf,offline Perr,88.052,88.05212682682435,0.0001268268243421744,Within printed precision
+11,test-11-pq.pdf,rt Perr,88.052,88.05212715323958,0.0001271532395747954,Within printed precision
+11,test-11-pq.pdf,jitter Perr,88.052,88.05212715323958,0.0001271532395747954,Within printed precision
+11,test-11-pq.pdf,offline Qerr,59.161,59.16129443176627,0.000294431766270975,Within printed precision
+11,test-11-pq.pdf,rt Qerr,59.161,59.161294602904285,0.00029460290428318103,Within printed precision
+11,test-11-pq.pdf,jitter Qerr,59.161,59.161294602904285,0.00029460290428318103,Within printed precision
+12,test-12-fcs-dpc.pdf,rt ExecMean,1.2161,1.2161197785182962,1.977851829626509e-05,Within printed precision
+12,test-12-fcs-dpc.pdf,jitter ExecMean,1.2002,1.200195747070899,4.252929100889702e-06,Within printed precision
+12,test-12-fcs-dpc.pdf,rt ExecP99,2.0586,2.0585965646698385,3.4353301616718568e-06,Within printed precision
+12,test-12-fcs-dpc.pdf,jitter ExecP99,2.2260,2.226031142830766,3.11428307662176e-05,Within printed precision
+12,test-12-fcs-dpc.pdf,rt ExecMax,17.4734,17.473379986324275,2.001367572646018e-05,Within printed precision
+12,test-12-fcs-dpc.pdf,jitter ExecMax,5.0439,5.043870218608221,2.9781391778449517e-05,Within printed precision
+12,test-12-fcs-dpc.pdf,Mean,99.9976,99.99764754417684,4.754417683727752e-05,Within printed precision
+12,test-12-fcs-dpc.pdf,Min,83.8431,83.84305791106495,4.2088935060746735e-05,Within printed precision
+12,test-12-fcs-dpc.pdf,Max,115.9843,115.98432421461303,2.4214613020490106e-05,Within printed precision
+12,test-12-fcs-dpc.pdf,RMS,1.0274,1.027434819044579,3.481904457891538e-05,Within printed precision
+12,test-12-fcs-dpc.pdf,P99,2.5847,2.5847106149666956,1.0614966695410288e-05,Within printed precision
+12,test-12-fcs-dpc.pdf,Peak,16.1569,16.156942088935054,4.208893505364131e-05,Within printed precision
+12,test-12-fcs-dpc.pdf,10ms Pref,0.50,0.5,0.0,Within printed precision
+12,test-12-fcs-dpc.pdf,40ms Pref,1.00,1.0,0.0,Within printed precision
+12,test-12-fcs-dpc.pdf,80ms Pref,1.00,1.0,0.0,Within printed precision
+12,test-12-fcs-dpc.pdf,10ms Qref,0.00,0.0,0.0,Within printed precision
+12,test-12-fcs-dpc.pdf,40ms Qref,0.00,0.0,0.0,Within printed precision
+12,test-12-fcs-dpc.pdf,80ms Qref,0.30,0.29999999999999993,5.551115123125783e-17,Within printed precision
+12,test-12-fcs-dpc.pdf,10ms Pmean,0.50408,0.5040789110380873,1.0889619126430716e-06,Within printed precision
+12,test-12-fcs-dpc.pdf,40ms Pmean,1.00243,1.0024275626784245,2.4373215754547317e-06,Within printed precision
+12,test-12-fcs-dpc.pdf,80ms Pmean,0.99998,0.9999843063707459,4.306370745887911e-06,Within printed precision
+12,test-12-fcs-dpc.pdf,10ms Qmean,-0.00918,-0.009178436040045718,1.5639599542822957e-06,Within printed precision
+12,test-12-fcs-dpc.pdf,40ms Qmean,-0.00412,-0.004118742824381044,1.2571756189561772e-06,Within printed precision
+12,test-12-fcs-dpc.pdf,80ms Qmean,0.29827,0.29827071889561607,7.188956160919524e-07,Within printed precision
+12,test-12-fcs-dpc.pdf,10ms Prmse,0.06904,0.06904049465710231,4.946571023067836e-07,Within printed precision
+12,test-12-fcs-dpc.pdf,40ms Prmse,0.06777,0.06777143193510986,1.431935109860727e-06,Within printed precision
+12,test-12-fcs-dpc.pdf,80ms Prmse,0.06580,0.0658042248553111,4.224855311096842e-06,Within printed precision
+12,test-12-fcs-dpc.pdf,10ms Qrmse,0.06001,0.06000581243829954,4.1875617004596966e-06,Within printed precision
+12,test-12-fcs-dpc.pdf,40ms Qrmse,0.06148,0.061483710270242055,3.710270242054947e-06,Within printed precision
+12,test-12-fcs-dpc.pdf,80ms Qrmse,0.06382,0.06382405090147178,4.050901471777668e-06,Within printed precision
+12,test-12-fcs-dpc.pdf,10ms Ptime,0.50393,0.5039334065502205,3.4065502204638776e-06,Within printed precision
+12,test-12-fcs-dpc.pdf,40ms Ptime,1.00244,1.0024385696692617,1.4303307382945718e-06,Within printed precision
+12,test-12-fcs-dpc.pdf,80ms Ptime,0.99994,0.9999410707896452,1.0707896451744858e-06,Within printed precision
+12,test-12-fcs-dpc.pdf,10ms Qtime,-0.00969,-0.009690706738666496,7.067386664956488e-07,Within printed precision
+12,test-12-fcs-dpc.pdf,40ms Qtime,-0.00457,-0.004570526690100131,5.266901001305113e-07,Within printed precision
+12,test-12-fcs-dpc.pdf,80ms Qtime,0.29776,0.29776191305461697,1.9130546169421336e-06,Within printed precision
+13,test-13-fcs-dpc-delay.pdf,Instant 10-30 ms Prmse,0.06904,0.06904049465710231,4.946571023067836e-07,Within printed precision
+13,test-13-fcs-dpc-delay.pdf,Instant 10-30 ms Qrmse,0.06001,0.06000581243829954,4.1875617004596966e-06,Within printed precision
+13,test-13-fcs-dpc-delay.pdf,Delayed 10-30 ms Prmse,0.10690,0.10690079916583667,7.991658366734988e-07,Within printed precision
+13,test-13-fcs-dpc-delay.pdf,Delayed 10-30 ms Qrmse,0.11820,0.11819981784098015,1.8215901985418892e-07,Within printed precision
+13,test-13-fcs-dpc-delay.pdf,Comp 10-30 ms Prmse,0.06963,0.06962550956379109,4.490436208912096e-06,Within printed precision
+13,test-13-fcs-dpc-delay.pdf,Comp 10-30 ms Qrmse,0.05885,0.058853234673213205,3.234673213205197e-06,Within printed precision
+13,test-13-fcs-dpc-delay.pdf,Reduction_pct 10-30 ms Prmse,34.87,34.86904671705954,0.0009532829404577114,Within printed precision
+13,test-13-fcs-dpc-delay.pdf,Reduction_pct 10-30 ms Qrmse,50.21,50.208692578197315,0.0013074218026858375,Within printed precision
+13,test-13-fcs-dpc-delay.pdf,Instant 30-35 ms Prmse,0.15970,0.15969675101966904,3.2489803309665444e-06,Within printed precision
+13,test-13-fcs-dpc-delay.pdf,Instant 30-35 ms Qrmse,0.06800,0.06800282855475709,2.8285547570838787e-06,Within printed precision
+13,test-13-fcs-dpc-delay.pdf,Delayed 30-35 ms Prmse,0.16809,0.16808670040107052,3.299598929473735e-06,Within printed precision
+13,test-13-fcs-dpc-delay.pdf,Delayed 30-35 ms Qrmse,0.13265,0.13265401348462783,4.013484627835018e-06,Within printed precision
+13,test-13-fcs-dpc-delay.pdf,Comp 30-35 ms Prmse,0.16151,0.1615126607402596,2.6607402596190433e-06,Within printed precision
+13,test-13-fcs-dpc-delay.pdf,Comp 30-35 ms Qrmse,0.06519,0.06519310908698046,3.1090869804656363e-06,Within printed precision
+13,test-13-fcs-dpc-delay.pdf,Reduction_pct 30-35 ms Prmse,3.91,3.9111004291979334,0.0011004291979332947,Within printed precision
+13,test-13-fcs-dpc-delay.pdf,Reduction_pct 30-35 ms Qrmse,50.85,50.854778250237295,0.004778250237293946,Within printed precision
+13,test-13-fcs-dpc-delay.pdf,Instant 40-60 ms Prmse,0.06777,0.06777143193510986,1.431935109860727e-06,Within printed precision
+13,test-13-fcs-dpc-delay.pdf,Instant 40-60 ms Qrmse,0.06148,0.061483710270242055,3.710270242054947e-06,Within printed precision
+13,test-13-fcs-dpc-delay.pdf,Delayed 40-60 ms Prmse,0.11235,0.11234920331100559,7.966889944144295e-07,Within printed precision
+13,test-13-fcs-dpc-delay.pdf,Delayed 40-60 ms Qrmse,0.13093,0.130927216139744,2.783860255983761e-06,Within printed precision
+13,test-13-fcs-dpc-delay.pdf,Comp 40-60 ms Prmse,0.06774,0.06774282125777442,2.8212577744268774e-06,Within printed precision
+13,test-13-fcs-dpc-delay.pdf,Comp 40-60 ms Qrmse,0.06149,0.061486143204758016,3.8567952419868434e-06,Within printed precision
+13,test-13-fcs-dpc-delay.pdf,Reduction_pct 40-60 ms Prmse,39.70,39.703336328742424,0.0033363287424208465,Within printed precision
+13,test-13-fcs-dpc-delay.pdf,Reduction_pct 40-60 ms Qrmse,53.04,53.03792059617969,0.002079403820310688,Within printed precision
+13,test-13-fcs-dpc-delay.pdf,Instant 60-65 ms Prmse,0.06809,0.0680852328375164,4.767162483598764e-06,Within printed precision
+13,test-13-fcs-dpc-delay.pdf,Instant 60-65 ms Qrmse,0.07275,0.07274612414308444,3.875856915552811e-06,Within printed precision
+13,test-13-fcs-dpc-delay.pdf,Delayed 60-65 ms Prmse,0.11371,0.11370856875881617,1.4312411838329764e-06,Within printed precision
+13,test-13-fcs-dpc-delay.pdf,Delayed 60-65 ms Qrmse,0.13413,0.1341275329177988,2.467082201196291e-06,Within printed precision
+13,test-13-fcs-dpc-delay.pdf,Comp 60-65 ms Prmse,0.06532,0.06532184253780343,1.8425378034286899e-06,Within printed precision
+13,test-13-fcs-dpc-delay.pdf,Comp 60-65 ms Qrmse,0.07988,0.07987548199192057,4.518008079434921e-06,Within printed precision
+13,test-13-fcs-dpc-delay.pdf,Reduction_pct 60-65 ms Prmse,42.55,42.55328050399119,0.003280503991192063,Within printed precision
+13,test-13-fcs-dpc-delay.pdf,Reduction_pct 60-65 ms Qrmse,40.45,40.448109158264366,0.0018908417356371388,Within printed precision
+13,test-13-fcs-dpc-delay.pdf,Instant 80-100 ms Prmse,0.06580,0.0658042248553111,4.224855311096842e-06,Within printed precision
+13,test-13-fcs-dpc-delay.pdf,Instant 80-100 ms Qrmse,0.06382,0.06382405090147178,4.050901471777668e-06,Within printed precision
+13,test-13-fcs-dpc-delay.pdf,Delayed 80-100 ms Prmse,0.10724,0.10723686348277181,3.1365172281916376e-06,Within printed precision
+13,test-13-fcs-dpc-delay.pdf,Delayed 80-100 ms Qrmse,0.13178,0.1317797757799559,2.2422004411493113e-07,Within printed precision
+13,test-13-fcs-dpc-delay.pdf,Comp 80-100 ms Prmse,0.06580,0.06580424080617711,4.240806177113754e-06,Within printed precision
+13,test-13-fcs-dpc-delay.pdf,Comp 80-100 ms Qrmse,0.06382,0.06382403647088418,4.036470884177801e-06,Within printed precision
+13,test-13-fcs-dpc-delay.pdf,Reduction_pct 80-100 ms Prmse,38.64,38.636548413457724,0.003451586542276175,Within printed precision
+13,test-13-fcs-dpc-delay.pdf,Reduction_pct 80-100 ms Qrmse,51.57,51.567654374024194,0.0023456259758063425,Within printed precision
+13,test-13-fcs-dpc-delay.pdf,Instant 0-100 ms Prmse,0.07790,0.07790460892818858,4.6089281885847155e-06,Within printed precision
+13,test-13-fcs-dpc-delay.pdf,Instant 0-100 ms Qrmse,0.06314,0.06313568936471489,4.310635285109665e-06,Within printed precision
+13,test-13-fcs-dpc-delay.pdf,Delayed 0-100 ms Prmse,0.12033,0.1203268207601893,3.1792398107050035e-06,Within printed precision
+13,test-13-fcs-dpc-delay.pdf,Delayed 0-100 ms Qrmse,0.12688,0.1268791025921892,8.974078107848449e-07,Within printed precision
+13,test-13-fcs-dpc-delay.pdf,Comp 0-100 ms Prmse,0.08247,0.08246697164092422,3.0283590757851364e-06,Within printed precision
+13,test-13-fcs-dpc-delay.pdf,Comp 0-100 ms Qrmse,0.06285,0.06284691843971216,3.081560287845897e-06,Within printed precision
+13,test-13-fcs-dpc-delay.pdf,Reduction_pct 0-100 ms Prmse,31.46,31.464181368773602,0.00418136877360098,Within printed precision
+13,test-13-fcs-dpc-delay.pdf,Reduction_pct 0-100 ms Qrmse,50.47,50.46708468477057,0.0029153152294298934,Within printed precision
+13,test-13-fcs-dpc-delay.pdf,Instant ExecMean,1.2320,1.2319589352947364,4.106470526354933e-05,Within printed precision
+13,test-13-fcs-dpc-delay.pdf,Instant ExecMax,5.3139,5.313925989835525,2.5989835524597993e-05,Within printed precision
+13,test-13-fcs-dpc-delay.pdf,Instant RMS,0.5738,0.5737741763940974,2.5823605902530744e-05,Within printed precision
+13,test-13-fcs-dpc-delay.pdf,Instant P99,1.8347,1.8347271588710896,2.7158871089616454e-05,Within printed precision
+13,test-13-fcs-dpc-delay.pdf,Instant Peak,3.6667,3.6666946949843577,5.305015642331767e-06,Within printed precision
+13,test-13-fcs-dpc-delay.pdf,Delayed ExecMean,1.4199,1.419884573788474,1.5426211525948474e-05,Within printed precision
+13,test-13-fcs-dpc-delay.pdf,Delayed ExecMax,17.6933,17.693282542895076,1.745710492428998e-05,Within printed precision
+13,test-13-fcs-dpc-delay.pdf,Delayed RMS,0.6488,0.648762389196469,3.761080353104074e-05,Within printed precision
+13,test-13-fcs-dpc-delay.pdf,Delayed P99,2.0356,2.0355578367701526,4.216322984751386e-05,Within printed precision
+13,test-13-fcs-dpc-delay.pdf,Delayed Peak,3.0309,3.030906250717308,6.2507173081982614e-06,Within printed precision
+13,test-13-fcs-dpc-delay.pdf,Comp ExecMean,1.2402,1.2402079817238536,7.981723853633937e-06,Within printed precision
+13,test-13-fcs-dpc-delay.pdf,Comp ExecMax,4.7792,4.779215562805465,1.5562805464774954e-05,Within printed precision
+13,test-13-fcs-dpc-delay.pdf,Comp RMS,0.6510,0.6510471493838499,4.714938384986489e-05,Within printed precision
+13,test-13-fcs-dpc-delay.pdf,Comp P99,2.0248,2.024755605924227,4.4394075772835606e-05,Within printed precision
+13,test-13-fcs-dpc-delay.pdf,Comp Peak,7.6749,7.674876108645492,2.389135450808766e-05,Within printed precision
